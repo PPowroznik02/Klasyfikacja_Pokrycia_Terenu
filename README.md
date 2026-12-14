@@ -38,10 +38,6 @@ Wyniki wskazują na dobrą jakość klasyfikacji.
 
 ### Mapa wynikowa
 
-![Mapa klasyfikacji pokrycia terenu](mapa_klasyfikacji.png)
-
-### Macierz błędów / wyniki walidacji (opcjonalnie)
-
-![Macierz błędów](macierz_bledow.png)
+![Mapa klasyfikacji pokrycia terenu](mapa_klasyfikacji.jpg)
 
 
